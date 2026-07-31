@@ -242,8 +242,6 @@ Détail dans `00_Documentation/README_IMPORTATION.txt`. Étapes :
 
 ---
 
-## Contact
-
 Ce projet illustre ma manière de travailler : partir de données hétérogènes, construire un modèle fiable, produire des indicateurs pertinents et transformer l'information en décisions exploitables.
 
 Si vous souhaitez échanger sur le projet ou discuter d'une opportunité en Data Analytics ou Business Intelligence, n'hésitez pas à me contacter.
