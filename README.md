@@ -17,7 +17,6 @@
   <img src="https://img.shields.io/badge/Power_BI-C75B12?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI" />
   <img src="https://img.shields.io/badge/Power_Query-C75B12?style=for-the-badge" alt="Power Query" />
   <img src="https://img.shields.io/badge/DAX-0F1E2E?style=for-the-badge" alt="DAX" />
-  <img src="https://img.shields.io/badge/Statut-Termin%C3%A9-2E9E5B?style=for-the-badge" alt="Statut" />
 </p>
 
 <p align="center">
