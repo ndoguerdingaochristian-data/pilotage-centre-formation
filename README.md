@@ -242,6 +242,16 @@ Détail dans `00_Documentation/README_IMPORTATION.txt`. Étapes :
 
 ---
 
-<div align="center">
-  <sub>Étude de cas réalisée par <b>Ndoguerdingao Christian</b> · <a href="https://github.com/ndoguerdingaochristian-data">Portfolio</a> · <a href="https://www.linkedin.com/in/ndoguerdingao-christian">LinkedIn</a></sub>
-</div>
+## Contact
+
+Ce projet illustre ma manière de travailler : partir de données hétérogènes, construire un modèle fiable, produire des indicateurs pertinents et transformer l'information en décisions exploitables.
+
+Si vous souhaitez échanger sur le projet ou discuter d'une opportunité en Data Analytics ou Business Intelligence, n'hésitez pas à me contacter.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ndoguerdingao-christian"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ndoguerdingaochristian@gmail.com"><img src="https://img.shields.io/badge/E--mail-C75B12?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-mail" /></a>
+  <a href="https://github.com/ndoguerdingaochristian-data"><img src="https://img.shields.io/badge/Portfolio-0F1E2E?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
+</p>
+
+<p align="center"><sub>Ndoguerdingao Christian</sub></p>
