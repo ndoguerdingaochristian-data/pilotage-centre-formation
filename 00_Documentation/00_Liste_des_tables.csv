@@ -1,0 +1,28 @@
+﻿Table,Format,NombreLignes,NombreColonnes,Role
+DimDate,Excel - feuille du classeur Dimensions_STAT_LEADERS.xlsx,905,11,Dimension
+DimRegion,Excel - feuille du classeur Dimensions_STAT_LEADERS.xlsx,10,4,Dimension
+DimCentre,Excel - feuille du classeur Dimensions_STAT_LEADERS.xlsx,9,7,Dimension
+DimProgramme,Excel - feuille du classeur Dimensions_STAT_LEADERS.xlsx,8,7,Dimension
+DimModule,Excel - feuille du classeur Dimensions_STAT_LEADERS.xlsx,18,5,Dimension
+DimFormateur,Excel - feuille du classeur Dimensions_STAT_LEADERS.xlsx,35,7,Dimension
+DimApprenant,Excel - feuille du classeur Dimensions_STAT_LEADERS.xlsx,650,10,Dimension
+DimEntreprisePartenaire,Excel - feuille du classeur Dimensions_STAT_LEADERS.xlsx,80,6,Dimension
+DimCanalMarketing,Excel - feuille du classeur Dimensions_STAT_LEADERS.xlsx,8,3,Dimension
+DimModePaiement,Excel - feuille du classeur Dimensions_STAT_LEADERS.xlsx,5,3,Dimension
+FactInscriptions,CSV UTF-8,920,12,Fait
+FactPaiements,CSV UTF-8,1227,8,Fait
+FactSessionsFormation,CSV UTF-8,345,11,Fait
+FactAssiduite,CSV UTF-8,2967,8,Fait
+FactNotes,CSV UTF-8,2696,9,Fait
+FactEvaluations,CSV UTF-8,871,9,Fait
+FactSatisfaction,CSV UTF-8,605,9,Fait
+FactCertifications,CSV UTF-8,871,9,Fait
+FactPlacement,CSV UTF-8,417,9,Fait
+FactDepenses,CSV UTF-8,620,9,Fait
+FactBudget,CSV UTF-8,810,8,Fait
+FactReclamations,CSV UTF-8,330,10,Fait
+FactProspects,JSON,1500,10,Fait
+FactCampagnesMarketing,JSON,180,10,Fait
+BridgeProgrammeModule,TSV,33,4,Pont
+BridgeFormateurModule,TSV,138,4,Pont
+ParametresObjectifs,XML,270,8,Paramètre

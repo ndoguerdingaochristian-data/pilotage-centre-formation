@@ -1,0 +1,211 @@
+﻿Table,Colonne,TypeIndicatif,Description
+DimDate,DateID,Nombre entier,Identifiant utilisé pour relier la table DimDate aux autres tables.
+DimDate,Date,Date,Date de référence pour les analyses temporelles.
+DimDate,Annee,Nombre entier,Variable descriptive ou de segmentation.
+DimDate,Trimestre,Texte,Variable descriptive ou de segmentation.
+DimDate,MoisNo,Nombre entier,Variable descriptive ou de segmentation.
+DimDate,MoisNom,Texte,Variable descriptive ou de segmentation.
+DimDate,Semestre,Texte,Variable descriptive ou de segmentation.
+DimDate,SemaineAnnee,Nombre entier,Variable descriptive ou de segmentation.
+DimDate,JourSemaine,Texte,Variable descriptive ou de segmentation.
+DimDate,EstWeekend,Texte,Variable descriptive ou de segmentation.
+DimDate,AnneeMois,Texte,Variable descriptive ou de segmentation.
+DimRegion,RegionID,Texte,Identifiant utilisé pour relier la table DimRegion aux autres tables.
+DimRegion,Region,Texte,Variable descriptive ou de segmentation.
+DimRegion,Zone,Texte,Variable descriptive ou de segmentation.
+DimRegion,ChefLieu,Texte,Variable descriptive ou de segmentation.
+DimCentre,CentreID,Texte,Identifiant utilisé pour relier la table DimCentre aux autres tables.
+DimCentre,NomCentre,Texte,Variable descriptive ou de segmentation.
+DimCentre,RegionID,Texte,Identifiant utilisé pour relier la table DimCentre aux autres tables.
+DimCentre,Ville,Texte,Variable descriptive ou de segmentation.
+DimCentre,TypeCentre,Texte,Variable descriptive ou de segmentation.
+DimCentre,DateOuverture,Date,Date de référence pour les analyses temporelles.
+DimCentre,CapaciteSalle,Nombre entier,Variable descriptive ou de segmentation.
+DimProgramme,ProgrammeID,Texte,Identifiant utilisé pour relier la table DimProgramme aux autres tables.
+DimProgramme,NomProgramme,Texte,Variable descriptive ou de segmentation.
+DimProgramme,Domaine,Texte,Variable descriptive ou de segmentation.
+DimProgramme,Niveau,Texte,Variable descriptive ou de segmentation.
+DimProgramme,DureeJours,Nombre entier,Variable descriptive ou de segmentation.
+DimProgramme,FraisProgramme,Nombre entier,Variable descriptive ou de segmentation.
+DimProgramme,ObjectifPrincipal,Texte,Variable descriptive ou de segmentation.
+DimModule,ModuleID,Texte,Identifiant utilisé pour relier la table DimModule aux autres tables.
+DimModule,NomModule,Texte,Variable descriptive ou de segmentation.
+DimModule,Domaine,Texte,Variable descriptive ou de segmentation.
+DimModule,DureeHeures,Nombre entier,Variable descriptive ou de segmentation.
+DimModule,NiveauModule,Texte,Variable descriptive ou de segmentation.
+DimFormateur,FormateurID,Texte,Identifiant utilisé pour relier la table DimFormateur aux autres tables.
+DimFormateur,NomFormateur,Texte,Variable descriptive ou de segmentation.
+DimFormateur,Sexe,Texte,Variable descriptive ou de segmentation.
+DimFormateur,StatutFormateur,Texte,Variable descriptive ou de segmentation.
+DimFormateur,Specialite,Texte,Variable descriptive ou de segmentation.
+DimFormateur,RegionID,Texte,Identifiant utilisé pour relier la table DimFormateur aux autres tables.
+DimFormateur,TarifJournalier,Nombre entier,Variable descriptive ou de segmentation.
+DimApprenant,ApprenantID,Texte,Identifiant utilisé pour relier la table DimApprenant aux autres tables.
+DimApprenant,NomApprenant,Texte,Variable descriptive ou de segmentation.
+DimApprenant,Sexe,Texte,Variable descriptive ou de segmentation.
+DimApprenant,Age,Nombre entier,Variable descriptive ou de segmentation.
+DimApprenant,RegionID,Texte,Identifiant utilisé pour relier la table DimApprenant aux autres tables.
+DimApprenant,Ville,Texte,Variable descriptive ou de segmentation.
+DimApprenant,NiveauEtudes,Texte,Variable descriptive ou de segmentation.
+DimApprenant,StatutProfessionnel,Texte,Variable descriptive ou de segmentation.
+DimApprenant,DatePremierContact,Date,Date de référence pour les analyses temporelles.
+DimApprenant,Email,Texte,Variable descriptive ou de segmentation.
+DimEntreprisePartenaire,EntrepriseID,Texte,Identifiant utilisé pour relier la table DimEntreprisePartenaire aux autres tables.
+DimEntreprisePartenaire,RaisonSociale,Texte,Variable descriptive ou de segmentation.
+DimEntreprisePartenaire,Secteur,Texte,Variable descriptive ou de segmentation.
+DimEntreprisePartenaire,RegionID,Texte,Identifiant utilisé pour relier la table DimEntreprisePartenaire aux autres tables.
+DimEntreprisePartenaire,Ville,Texte,Variable descriptive ou de segmentation.
+DimEntreprisePartenaire,TypePartenaire,Texte,Variable descriptive ou de segmentation.
+DimCanalMarketing,CanalID,Texte,Identifiant utilisé pour relier la table DimCanalMarketing aux autres tables.
+DimCanalMarketing,Canal,Texte,Variable descriptive ou de segmentation.
+DimCanalMarketing,FamilleCanal,Texte,Variable descriptive ou de segmentation.
+DimModePaiement,ModePaiementID,Texte,Identifiant utilisé pour relier la table DimModePaiement aux autres tables.
+DimModePaiement,ModePaiement,Texte,Variable descriptive ou de segmentation.
+DimModePaiement,DelaiComptabilisation,Nombre entier,Variable descriptive ou de segmentation.
+FactInscriptions,InscriptionID,Texte,Identifiant utilisé pour relier la table FactInscriptions aux autres tables.
+FactInscriptions,ApprenantID,Texte,Identifiant utilisé pour relier la table FactInscriptions aux autres tables.
+FactInscriptions,ProgrammeID,Texte,Identifiant utilisé pour relier la table FactInscriptions aux autres tables.
+FactInscriptions,CentreID,Texte,Identifiant utilisé pour relier la table FactInscriptions aux autres tables.
+FactInscriptions,EntrepriseID,Texte,Identifiant utilisé pour relier la table FactInscriptions aux autres tables.
+FactInscriptions,DateInscriptionID,Nombre entier,Identifiant utilisé pour relier la table FactInscriptions aux autres tables.
+FactInscriptions,DateInscription,Date,Date de référence pour les analyses temporelles.
+FactInscriptions,StatutInscription,Texte,Variable descriptive ou de segmentation.
+FactInscriptions,MontantInscription,Nombre entier,Valeur monétaire en FCFA.
+FactInscriptions,Remise,Nombre entier,Variable descriptive ou de segmentation.
+FactInscriptions,CanalID,Texte,Identifiant utilisé pour relier la table FactInscriptions aux autres tables.
+FactInscriptions,TypeClient,Texte,Variable descriptive ou de segmentation.
+FactPaiements,PaiementID,Texte,Identifiant utilisé pour relier la table FactPaiements aux autres tables.
+FactPaiements,InscriptionID,Texte,Identifiant utilisé pour relier la table FactPaiements aux autres tables.
+FactPaiements,ApprenantID,Texte,Identifiant utilisé pour relier la table FactPaiements aux autres tables.
+FactPaiements,DatePaiementID,Nombre entier,Identifiant utilisé pour relier la table FactPaiements aux autres tables.
+FactPaiements,DatePaiement,Date,Date de référence pour les analyses temporelles.
+FactPaiements,ModePaiementID,Texte,Identifiant utilisé pour relier la table FactPaiements aux autres tables.
+FactPaiements,MontantPaiement,Nombre entier,Valeur monétaire en FCFA.
+FactPaiements,StatutPaiement,Texte,Variable descriptive ou de segmentation.
+FactSessionsFormation,SessionID,Texte,Identifiant utilisé pour relier la table FactSessionsFormation aux autres tables.
+FactSessionsFormation,ProgrammeID,Texte,Identifiant utilisé pour relier la table FactSessionsFormation aux autres tables.
+FactSessionsFormation,ModuleID,Texte,Identifiant utilisé pour relier la table FactSessionsFormation aux autres tables.
+FactSessionsFormation,CentreID,Texte,Identifiant utilisé pour relier la table FactSessionsFormation aux autres tables.
+FactSessionsFormation,FormateurID,Texte,Identifiant utilisé pour relier la table FactSessionsFormation aux autres tables.
+FactSessionsFormation,DateDebutID,Nombre entier,Identifiant utilisé pour relier la table FactSessionsFormation aux autres tables.
+FactSessionsFormation,DateDebut,Date,Date de référence pour les analyses temporelles.
+FactSessionsFormation,DateFin,Date,Date de référence pour les analyses temporelles.
+FactSessionsFormation,FormatSession,Texte,Variable descriptive ou de segmentation.
+FactSessionsFormation,NombrePlaces,Nombre entier,Variable descriptive ou de segmentation.
+FactSessionsFormation,CoutPrevu,Nombre entier,Variable descriptive ou de segmentation.
+FactAssiduite,PresenceID,Texte,Identifiant utilisé pour relier la table FactAssiduite aux autres tables.
+FactAssiduite,SessionID,Texte,Identifiant utilisé pour relier la table FactAssiduite aux autres tables.
+FactAssiduite,ApprenantID,Texte,Identifiant utilisé pour relier la table FactAssiduite aux autres tables.
+FactAssiduite,InscriptionID,Texte,Identifiant utilisé pour relier la table FactAssiduite aux autres tables.
+FactAssiduite,DatePresenceID,Nombre entier,Identifiant utilisé pour relier la table FactAssiduite aux autres tables.
+FactAssiduite,DatePresence,Date,Date de référence pour les analyses temporelles.
+FactAssiduite,StatutPresence,Texte,Variable descriptive ou de segmentation.
+FactAssiduite,RetardMinutes,Nombre entier,Variable descriptive ou de segmentation.
+FactNotes,NoteID,Texte,Identifiant utilisé pour relier la table FactNotes aux autres tables.
+FactNotes,InscriptionID,Texte,Identifiant utilisé pour relier la table FactNotes aux autres tables.
+FactNotes,ApprenantID,Texte,Identifiant utilisé pour relier la table FactNotes aux autres tables.
+FactNotes,ProgrammeID,Texte,Identifiant utilisé pour relier la table FactNotes aux autres tables.
+FactNotes,ModuleID,Texte,Identifiant utilisé pour relier la table FactNotes aux autres tables.
+FactNotes,DateEvaluationID,Nombre entier,Identifiant utilisé pour relier la table FactNotes aux autres tables.
+FactNotes,DateEvaluation,Date,Date de référence pour les analyses temporelles.
+FactNotes,NoteSur20,Nombre décimal,Indicateur de performance ou d'évaluation.
+FactNotes,TypeEvaluation,Texte,Variable descriptive ou de segmentation.
+FactEvaluations,EvaluationID,Texte,Identifiant utilisé pour relier la table FactEvaluations aux autres tables.
+FactEvaluations,InscriptionID,Texte,Identifiant utilisé pour relier la table FactEvaluations aux autres tables.
+FactEvaluations,ApprenantID,Texte,Identifiant utilisé pour relier la table FactEvaluations aux autres tables.
+FactEvaluations,ProgrammeID,Texte,Identifiant utilisé pour relier la table FactEvaluations aux autres tables.
+FactEvaluations,DateEvaluationID,Nombre entier,Identifiant utilisé pour relier la table FactEvaluations aux autres tables.
+FactEvaluations,DateEvaluation,Date,Date de référence pour les analyses temporelles.
+FactEvaluations,ScoreFinal,Nombre décimal,Indicateur de performance ou d'évaluation.
+FactEvaluations,StatutFinal,Texte,Variable descriptive ou de segmentation.
+FactEvaluations,Mention,Texte,Variable descriptive ou de segmentation.
+FactSatisfaction,SatisfactionID,Texte,Identifiant utilisé pour relier la table FactSatisfaction aux autres tables.
+FactSatisfaction,InscriptionID,Texte,Identifiant utilisé pour relier la table FactSatisfaction aux autres tables.
+FactSatisfaction,ApprenantID,Texte,Identifiant utilisé pour relier la table FactSatisfaction aux autres tables.
+FactSatisfaction,ProgrammeID,Texte,Identifiant utilisé pour relier la table FactSatisfaction aux autres tables.
+FactSatisfaction,DateEnqueteID,Nombre entier,Identifiant utilisé pour relier la table FactSatisfaction aux autres tables.
+FactSatisfaction,DateEnquete,Date,Date de référence pour les analyses temporelles.
+FactSatisfaction,ScoreSatisfaction,Nombre entier,Indicateur de performance ou d'évaluation.
+FactSatisfaction,Recommanderait,Texte,Variable descriptive ou de segmentation.
+FactSatisfaction,CommentaireCourt,Texte,Variable descriptive ou de segmentation.
+FactCertifications,CertificationID,Texte,Identifiant utilisé pour relier la table FactCertifications aux autres tables.
+FactCertifications,InscriptionID,Texte,Identifiant utilisé pour relier la table FactCertifications aux autres tables.
+FactCertifications,ApprenantID,Texte,Identifiant utilisé pour relier la table FactCertifications aux autres tables.
+FactCertifications,ProgrammeID,Texte,Identifiant utilisé pour relier la table FactCertifications aux autres tables.
+FactCertifications,DateCertificationID,Nombre entier,Identifiant utilisé pour relier la table FactCertifications aux autres tables.
+FactCertifications,DateCertification,Date,Date de référence pour les analyses temporelles.
+FactCertifications,CertificationObtenue,Texte,Variable descriptive ou de segmentation.
+FactCertifications,TypeCertificat,Texte,Variable descriptive ou de segmentation.
+FactCertifications,NumeroCertificat,Texte,Variable descriptive ou de segmentation.
+FactPlacement,PlacementID,Texte,Identifiant utilisé pour relier la table FactPlacement aux autres tables.
+FactPlacement,ApprenantID,Texte,Identifiant utilisé pour relier la table FactPlacement aux autres tables.
+FactPlacement,InscriptionID,Texte,Identifiant utilisé pour relier la table FactPlacement aux autres tables.
+FactPlacement,ProgrammeID,Texte,Identifiant utilisé pour relier la table FactPlacement aux autres tables.
+FactPlacement,DateSuiviID,Nombre entier,Identifiant utilisé pour relier la table FactPlacement aux autres tables.
+FactPlacement,DateSuivi,Date,Date de référence pour les analyses temporelles.
+FactPlacement,StatutPlacement,Texte,Variable descriptive ou de segmentation.
+FactPlacement,SalaireMensuelEstime,Nombre entier,Valeur monétaire en FCFA.
+FactPlacement,OrganisationAccueil,Texte,Variable descriptive ou de segmentation.
+FactDepenses,DepenseID,Texte,Identifiant utilisé pour relier la table FactDepenses aux autres tables.
+FactDepenses,CentreID,Texte,Identifiant utilisé pour relier la table FactDepenses aux autres tables.
+FactDepenses,ProgrammeID,Texte,Identifiant utilisé pour relier la table FactDepenses aux autres tables.
+FactDepenses,DateDepenseID,Nombre entier,Identifiant utilisé pour relier la table FactDepenses aux autres tables.
+FactDepenses,DateDepense,Date,Date de référence pour les analyses temporelles.
+FactDepenses,CategorieDepense,Texte,Variable descriptive ou de segmentation.
+FactDepenses,MontantDepense,Nombre entier,Valeur monétaire en FCFA.
+FactDepenses,Fournisseur,Texte,Variable descriptive ou de segmentation.
+FactDepenses,Justifiee,Texte,Variable descriptive ou de segmentation.
+FactBudget,BudgetID,Texte,Identifiant utilisé pour relier la table FactBudget aux autres tables.
+FactBudget,CentreID,Texte,Identifiant utilisé pour relier la table FactBudget aux autres tables.
+FactBudget,ProgrammeID,Texte,Identifiant utilisé pour relier la table FactBudget aux autres tables.
+FactBudget,Annee,Nombre entier,Variable descriptive ou de segmentation.
+FactBudget,MoisNo,Nombre entier,Variable descriptive ou de segmentation.
+FactBudget,DateBudgetID,Nombre entier,Identifiant utilisé pour relier la table FactBudget aux autres tables.
+FactBudget,BudgetPrevu,Nombre entier,Valeur monétaire en FCFA.
+FactBudget,BudgetExecute,Nombre entier,Valeur monétaire en FCFA.
+FactReclamations,ReclamationID,Texte,Identifiant utilisé pour relier la table FactReclamations aux autres tables.
+FactReclamations,ApprenantID,Texte,Identifiant utilisé pour relier la table FactReclamations aux autres tables.
+FactReclamations,InscriptionID,Texte,Identifiant utilisé pour relier la table FactReclamations aux autres tables.
+FactReclamations,CentreID,Texte,Identifiant utilisé pour relier la table FactReclamations aux autres tables.
+FactReclamations,DateReclamationID,Nombre entier,Identifiant utilisé pour relier la table FactReclamations aux autres tables.
+FactReclamations,DateReclamation,Date,Date de référence pour les analyses temporelles.
+FactReclamations,CategorieReclamation,Texte,Variable descriptive ou de segmentation.
+FactReclamations,Priorite,Texte,Variable descriptive ou de segmentation.
+FactReclamations,StatutReclamation,Texte,Variable descriptive ou de segmentation.
+FactReclamations,DelaiTraitementJours,Nombre entier,Variable descriptive ou de segmentation.
+FactProspects,ProspectID,Texte,Identifiant utilisé pour relier la table FactProspects aux autres tables.
+FactProspects,DateContactID,Nombre entier,Identifiant utilisé pour relier la table FactProspects aux autres tables.
+FactProspects,DateContact,Texte,Date de référence pour les analyses temporelles.
+FactProspects,CanalID,Texte,Identifiant utilisé pour relier la table FactProspects aux autres tables.
+FactProspects,RegionID,Texte,Identifiant utilisé pour relier la table FactProspects aux autres tables.
+FactProspects,Ville,Texte,Variable descriptive ou de segmentation.
+FactProspects,ProgrammeID,Texte,Identifiant utilisé pour relier la table FactProspects aux autres tables.
+FactProspects,StatutProspect,Texte,Variable descriptive ou de segmentation.
+FactProspects,ProbabiliteConversion,Nombre décimal,Variable descriptive ou de segmentation.
+FactProspects,BudgetDeclare,Nombre entier,Valeur monétaire en FCFA.
+FactCampagnesMarketing,CampagneID,Texte,Identifiant utilisé pour relier la table FactCampagnesMarketing aux autres tables.
+FactCampagnesMarketing,CanalID,Texte,Identifiant utilisé pour relier la table FactCampagnesMarketing aux autres tables.
+FactCampagnesMarketing,DateDebutID,Nombre entier,Identifiant utilisé pour relier la table FactCampagnesMarketing aux autres tables.
+FactCampagnesMarketing,DateDebut,Texte,Date de référence pour les analyses temporelles.
+FactCampagnesMarketing,DateFin,Texte,Date de référence pour les analyses temporelles.
+FactCampagnesMarketing,BudgetCampagne,Nombre entier,Valeur monétaire en FCFA.
+FactCampagnesMarketing,Impressions,Nombre entier,Variable descriptive ou de segmentation.
+FactCampagnesMarketing,Clics,Nombre entier,Variable descriptive ou de segmentation.
+FactCampagnesMarketing,ProspectsGeneres,Nombre entier,Variable descriptive ou de segmentation.
+FactCampagnesMarketing,InscriptionsAttribuees,Nombre entier,Variable descriptive ou de segmentation.
+BridgeProgrammeModule,ProgrammeID,Texte,Identifiant utilisé pour relier la table BridgeProgrammeModule aux autres tables.
+BridgeProgrammeModule,ModuleID,Texte,Identifiant utilisé pour relier la table BridgeProgrammeModule aux autres tables.
+BridgeProgrammeModule,OrdreModule,Nombre entier,Variable descriptive ou de segmentation.
+BridgeProgrammeModule,Obligatoire,Texte,Variable descriptive ou de segmentation.
+BridgeFormateurModule,FormateurID,Texte,Identifiant utilisé pour relier la table BridgeFormateurModule aux autres tables.
+BridgeFormateurModule,ModuleID,Texte,Identifiant utilisé pour relier la table BridgeFormateurModule aux autres tables.
+BridgeFormateurModule,NiveauMaitrise,Texte,Variable descriptive ou de segmentation.
+BridgeFormateurModule,Principal,Texte,Variable descriptive ou de segmentation.
+ParametresObjectifs,ObjectifID,Texte,Identifiant utilisé pour relier la table ParametresObjectifs aux autres tables.
+ParametresObjectifs,Annee,Nombre entier,Variable descriptive ou de segmentation.
+ParametresObjectifs,MoisNo,Nombre entier,Variable descriptive ou de segmentation.
+ParametresObjectifs,CentreID,Texte,Identifiant utilisé pour relier la table ParametresObjectifs aux autres tables.
+ParametresObjectifs,CibleInscriptions,Nombre entier,Variable descriptive ou de segmentation.
+ParametresObjectifs,CibleCA,Nombre entier,Valeur monétaire en FCFA.
+ParametresObjectifs,CibleSatisfaction,Nombre décimal,Variable descriptive ou de segmentation.
+ParametresObjectifs,CiblePlacement,Nombre décimal,Variable descriptive ou de segmentation.
