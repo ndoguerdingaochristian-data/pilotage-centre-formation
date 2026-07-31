@@ -254,4 +254,4 @@ Si vous souhaitez échanger sur le projet ou discuter d'une opportunité en Data
   <a href="https://github.com/ndoguerdingaochristian-data"><img src="https://img.shields.io/badge/Portfolio-0F1E2E?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-<p align="center"><sub>Ndoguerdingao Christian</sub></p>
+<p align="center"><sub><b>Ndoguerdingao Christian</b></sub></p>
