@@ -1,11 +1,6 @@
 <!--
 ====================================================================
  README - pilotage-centre-formation  (STAT-LEADER'S)
- Rédigé à partir du projet réel : modèle, mesures et captures.
- À faire avant publication :
-  - déposer vos 6 captures dans assets/screenshots/ avec les noms
-    indiqués (synthese.png, commercial.png, ... )
-  - déposer le fichier .pbix dans src/
 ====================================================================
 -->
 
